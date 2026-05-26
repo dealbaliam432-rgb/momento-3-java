@@ -6,6 +6,5 @@ import org.springframework.stereotype.Repository;
 
 @Repository
 public interface ProductoRepository extends JpaRepository<Producto, Long> {
-    // Al heredar de JpaRepository, automáticamente ganas funciones para guardar,
-    // buscar y borrar productos.
+
 }
